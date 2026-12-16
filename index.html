@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPORA | Flight Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    
+<header>
+    <nav>
+        <h2>TRIPORA</h2>
+
+        <a href="index.html">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="mybookings.html">My Bookings</a>
+
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="register.html" id="registerLink">Register</a>
+
+        <span id="userWelcome" style="display:none;"></span>
+        <a href="#" id="logoutLink" style="display:none;">Logout</a>
+    </nav>
+</header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tagline">DISCOVER THE WORLD WITH TRIPORA</p>
+
+            <h1>Your Journey,<br>
+                <span>Our Priority.</span>
+            </h1>
+
+            <p class="hero-text">
+                Explore destinations, compare flights and book
+                your next journey with confidence.
+            </p>
+
+            <a href="#booking" class="explore-btn">
+                Explore Flights
+            </a>
+        </div>
+    </section>
+
+    <!-- Flight Search -->
+    <section class="booking-section" id="booking">
+
+        <div class="section-heading">
+            <h2>Book Your Flight</h2>
+            <p>Find the best flights for your journey</p>
+        </div>
+
+        <form id="flightForm">
+
+            <div class="trip-options">
+                <label>
+                    <input type="radio" name="trip" value="oneway" checked>
+                    One Way
+                </label>
+
+                <label>
+                    <input type="radio" name="trip" value="roundtrip">
+                    Round Trip
+                </label>
+            </div>
+
+            <div class="search-grid">
+
+                <div class="form-group">
+                    <label>From</label>
+                    <input type="text" id="from"
+                    placeholder="Departure city" required>
+                </div>
+
+                <div class="form-group">
+                    <label>To</label>
+                    <input type="text" id="to"
+                    placeholder="Destination city" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Departure Date</label>
+                    <input type="date" id="departure" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Return Date</label>
+                    <input type="date" id="returnDate" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label>Passengers</label>
+                    <select id="passengers">
+                        <option value="1">1 Passenger</option>
+                        <option value="2">2 Passengers</option>
+                        <option value="3">3 Passengers</option>
+                        <option value="4">4 Passengers</option>
+                        <option value="5">5 Passengers</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Class</label>
+                    <select id="travelClass">
+                        <option value="Economy">Economy</option>
+                        <option value="Business">Business</option>
+                        <option value="First Class">First Class</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="submit" class="search-btn">
+                Search Flights →
+            </button>
+
+        </form>
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+
+        <div class="section-heading">
+            <h2>Popular Destinations</h2>
+            <p>Explore beautiful places around the world</p>
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2"
+                alt="Goa beach">
+                <div class="destination-info">
+                    <h3>Goa, India</h3>
+                    <p>Explore beautiful beaches</p>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+                alt="Dubai skyline">
+                <div class="destination-info">
+                    <h3>Dubai, UAE</h3>
+                    <p>Experience luxury travel</p>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+                alt="Paris">
+                <div class="destination-info">
+                    <h3>Paris, France</h3>
+                    <p>Discover the city of love</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="section-heading">
+            <h2>Why Choose TRIPORA?</h2>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>✈ Easy Booking</h3>
+                <p>Book your flights through a simple process.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💳 Secure Demo Payment</h3>
+                <p>Experience a simulated payment process.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🎫 Instant Ticket</h3>
+                <p>View and print your booking confirmation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>TRIPORA</h2>
+        <p>Your Journey, Our Priority.</p>
+        <p>© 2026 TRIPORA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

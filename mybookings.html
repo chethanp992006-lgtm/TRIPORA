@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPORA | My Bookings</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mybookings.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>TRIPORA</h2>
+        <a href="index.html">Home</a>
+        <a href="flights.html">Flights</a>
+        <a href="mybookings.html">My Bookings</a>
+    </nav>
+</header>
+
+<main class="mybookings-container">
+
+    <div class="bookings-heading">
+        <div>
+            <h1>My Bookings</h1>
+            <p>Manage your trips and view your flight tickets.</p>
+        </div>
+
+        <a href="index.html" class="new-booking-btn">
+            + Book New Flight
+        </a>
+    </div>
+
+    <div class="booking-stats">
+        <div class="stat-card">
+            <h2 id="totalBookings">0</h2>
+            <p>Total Bookings</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="confirmedBookings">0</h2>
+            <p>Confirmed</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="totalPassengers">0</h2>
+            <p>Total Passengers</p>
+        </div>
+    </div>
+
+    <section class="bookings-section">
+        <h2>Booking History</h2>
+
+        <div id="bookingsList">
+            Loading bookings...
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 TRIPORA. Your Journey, Our Priority.</p>
+</footer>
+
+<script src="js/mybookings.js"></script>
+
+</body>
+</html>

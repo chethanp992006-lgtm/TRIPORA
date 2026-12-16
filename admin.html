@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPORA | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>TRIPORA ADMIN</h2>
+        <a href="index.html">View Website</a>
+        <a href="mybookings.html">Bookings</a>
+        <a href="#" id="adminLogout">Logout</a>
+    </nav>
+</header>
+
+<main class="admin-container">
+
+    <div class="admin-heading">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>Manage your flight booking operations.</p>
+        </div>
+        <span class="admin-badge">ADMIN PANEL</span>
+    </div>
+
+    <!-- Dashboard Statistics -->
+
+    <section class="admin-stats">
+
+        <div class="admin-stat-card">
+            <span>Total Bookings</span>
+            <h2 id="adminTotalBookings">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <span>Confirmed Bookings</span>
+            <h2 id="adminConfirmedBookings">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <span>Total Passengers</span>
+            <h2 id="adminPassengers">0</h2>
+        </div>
+
+        <div class="admin-stat-card">
+            <span>Demo Revenue</span>
+            <h2 id="adminRevenue">₹0</h2>
+        </div>
+
+    </section>
+
+    <!-- Admin Navigation -->
+
+    <section class="admin-menu">
+        <a href="#addFlight">Add Flights</a>
+        <a href="#manageFlights">Manage Flights</a>
+        <a href="#manageBookings">Manage Bookings</a>
+    </section>
+
+    <!-- Add Flight -->
+
+    <section class="admin-section" id="addFlight">
+
+        <h2>Add New Flight</h2>
+
+        <form id="addFlightForm" class="admin-form">
+
+            <div>
+                <label>Airline Name</label>
+                <input type="text" id="airlineName"
+                       placeholder="Example: Air India" required>
+            </div>
+
+            <div>
+                <label>Flight Number</label>
+                <input type="text" id="flightNumber"
+                       placeholder="Example: AI-205" required>
+            </div>
+
+            <div>
+                <label>From</label>
+                <input type="text" id="flightFrom"
+                       placeholder="Departure city" required>
+            </div>
+
+            <div>
+                <label>To</label>
+                <input type="text" id="flightTo"
+                       placeholder="Destination city" required>
+            </div>
+
+            <div>
+                <label>Departure Time</label>
+                <input type="time" id="flightDeparture" required>
+            </div>
+
+            <div>
+                <label>Arrival Time</label>
+                <input type="time" id="flightArrival" required>
+            </div>
+
+            <div>
+                <label>Duration</label>
+                <input type="text" id="flightDuration"
+                       placeholder="Example: 2h 30m" required>
+            </div>
+
+            <div>
+                <label>Ticket Price (₹)</label>
+                <input type="number" id="flightPrice"
+                       min="1" placeholder="Enter price" required>
+            </div>
+
+            <div class="admin-form-button">
+                <button type="submit">+ Add Flight</button>
+            </div>
+
+        </form>
+
+        <p id="adminMessage"></p>
+
+    </section>
+
+    <!-- Manage Flights -->
+
+    <section class="admin-section" id="manageFlights">
+
+        <h2>Manage Flights</h2>
+
+        <div id="adminFlightList">
+            No additional flights added.
+        </div>
+
+    </section>
+
+    <!-- Manage Bookings -->
+
+    <section class="admin-section" id="manageBookings">
+
+        <h2>Recent Bookings</h2>
+
+        <div id="adminBookingList">
+            No bookings available.
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 TRIPORA Admin Panel.</p>
+</footer>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

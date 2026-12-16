@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passenger Booking | TRIPORA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">TRIP<span>ORA</span></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="mybookings.html">My Bookings</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Page Heading -->
+    <section class="booking-heading">
+        <h1>Complete Your Booking</h1>
+        <p>Enter passenger details and select your preferred seats.</p>
+    </section>
+
+
+    <main class="booking-layout">
+
+        <!-- Passenger Details -->
+        <section class="passenger-section">
+
+            <h2>Passenger Information</h2>
+            <p class="section-description">
+                Please enter the correct passenger details.
+            </p>
+
+            <form id="passengerForm">
+
+                <div id="passengerFields"></div>
+
+                <h2 class="seat-heading">Select Your Seats</h2>
+
+                <p class="section-description">
+                    Choose one seat for each passenger.
+                </p>
+
+                <div class="seat-legend">
+                    <span><i class="available"></i> Available</span>
+                    <span><i class="selected"></i> Selected</span>
+                    <span><i class="occupied"></i> Occupied</span>
+                </div>
+
+                <div class="aircraft-label">
+                    ✈ AIRCRAFT SEATING
+                </div>
+
+                <div id="seatMap" class="seat-map"></div>
+
+                <p id="seatMessage" class="seat-message">
+                    Please select your seats.
+                </p>
+
+                <button type="submit" class="continue-btn">
+                    Continue to Payment →
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Flight Summary -->
+        <aside class="fare-section">
+
+            <h2>Flight Summary</h2>
+
+            <div id="bookingFlightDetails">
+                Loading flight details...
+            </div>
+
+            <div class="fare-details">
+
+                <h3>Fare Summary</h3>
+
+                <div class="fare-row">
+                    <span>Flight Fare</span>
+                    <strong id="flightFare">₹0</strong>
+                </div>
+
+                <div class="fare-row">
+                    <span>Taxes and Fees</span>
+                    <strong id="taxAmount">₹0</strong>
+                </div>
+
+                <div class="fare-row total-row">
+                    <span>Total Amount</span>
+                    <strong id="totalAmount">₹0</strong>
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <h2>TRIPORA</h2>
+        <p>Your Journey, Our Priority.</p>
+        <p>© 2026 TRIPORA. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="js/booking.js"></script>
+
+</body>
+</html>

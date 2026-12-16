@@ -1,0 +1,232 @@
+
+/* TRIPORA ADMIN DASHBOARD */
+
+.admin-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.admin-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    gap: 15px;
+}
+
+.admin-heading h1 {
+    color: #102a43;
+    font-size: 32px;
+}
+
+.admin-heading p {
+    color: #627d98;
+    margin-top: 8px;
+}
+
+.admin-badge {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 10px 17px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* STATISTICS */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #1976d2;
+    box-shadow: 0 5px 18px rgba(16, 42, 67, 0.08);
+}
+
+.admin-stat-card span {
+    color: #627d98;
+    font-size: 14px;
+}
+
+.admin-stat-card h2 {
+    color: #102a43;
+    font-size: 28px;
+    margin-top: 12px;
+}
+
+/* ADMIN MENU */
+
+.admin-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.admin-menu a {
+    background: #102a43;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admin-menu a:hover {
+    background: #1976d2;
+}
+
+/* ADMIN SECTIONS */
+
+.admin-section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.08);
+}
+
+.admin-section h2 {
+    color: #102a43;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+/* ADD FLIGHT FORM */
+
+.admin-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.admin-form label {
+    display: block;
+    color: #334e68;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.admin-form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #bcccdc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.admin-form input:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.10);
+}
+
+.admin-form-button {
+    display: flex;
+    align-items: end;
+}
+
+.admin-form button {
+    background: #1976d2;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.admin-form button:hover {
+    background: #102a43;
+}
+
+#adminMessage {
+    margin-top: 15px;
+    color: #159447;
+    font-weight: 600;
+}
+
+/* FLIGHT AND BOOKING CARDS */
+
+.admin-flight-card,
+.admin-booking-card {
+    padding: 20px;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.admin-flight-card h3,
+.admin-booking-card h3 {
+    color: #102a43;
+    margin-bottom: 8px;
+}
+
+.admin-flight-card p,
+.admin-booking-card p {
+    color: #627d98;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.delete-flight-btn {
+    background: #d32f2f;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.delete-flight-btn:hover {
+    background: #a91e1e;
+}
+
+@media (max-width: 800px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .admin-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-stats,
+    .admin-form {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-section {
+        padding: 20px;
+    }
+
+    .admin-menu {
+        flex-direction: column;
+    }
+
+    .admin-menu a {
+        text-align: center;
+    }
+}

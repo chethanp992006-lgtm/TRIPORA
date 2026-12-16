@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Available Flights | TRIPORA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/flights.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                TRIP<span>ORA</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#destinations">Destinations</a></li>
+                <li><a href="mybookings.html">My Bookings</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Page Heading -->
+    <section class="results-heading">
+
+        <p>TRIPORA FLIGHT SEARCH</p>
+
+        <h1>Choose Your Flight</h1>
+
+        <span>
+            Compare flights and select the best option for your journey.
+        </span>
+
+    </section>
+
+
+    <!-- Journey Details -->
+    <section class="journey-container">
+
+        <div class="journey-box">
+
+            <div class="journey-item">
+                <small>FROM</small>
+                <h3 id="fromCity">--</h3>
+            </div>
+
+            <div class="journey-arrow">✈</div>
+
+            <div class="journey-item">
+                <small>TO</small>
+                <h3 id="toCity">--</h3>
+            </div>
+
+            <div class="journey-item">
+                <small>DEPARTURE</small>
+                <h3 id="travelDate">--</h3>
+            </div>
+
+            <div class="journey-item">
+                <small>RETURN</small>
+                <h3 id="returnTravelDate">One Way</h3>
+            </div>
+
+            <div class="journey-item">
+                <small>PASSENGERS</small>
+                <h3 id="passengerCount">--</h3>
+            </div>
+
+        </div>
+
+        <a href="index.html#booking" class="modify-btn">
+            Modify Search
+        </a>
+
+    </section>
+
+
+    <!-- Flight Results -->
+    <main class="flight-results">
+
+        <div class="results-title">
+            <div>
+                <h2>Available Flights</h2>
+                <p>Select your preferred airline and schedule.</p>
+            </div>
+
+            <span id="flightCount">Loading flights...</span>
+        </div>
+
+
+        <!-- Flight Cards will appear here -->
+        <div id="flightList" class="flight-list">
+
+        </div>
+
+        <p class="demo-note">
+            Note: These are sample demo flights and prices.
+            They are not live airline schedules or real bookings.
+        </p>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <h2>TRIPORA</h2>
+        <p>Your Journey, Our Priority.</p>
+        <p>© 2026 TRIPORA. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="js/flights.js"></script>
+
+</body>
+</html>

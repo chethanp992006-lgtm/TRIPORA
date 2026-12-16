@@ -1,0 +1,143 @@
+
+/* TRIPORA LOGIN AND REGISTER DESIGN */
+
+.auth-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #f4f7fb;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 38px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(16, 42, 67, 0.10);
+}
+
+.auth-logo {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.auth-logo h1 {
+    color: #1976d2;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.auth-logo p {
+    color: #829ab1;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.auth-card > h2 {
+    color: #102a43;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.auth-description {
+    color: #627d98;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.auth-card form label {
+    display: block;
+    color: #334e68;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 16px 0 8px;
+}
+
+.auth-card form input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #bcccdc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.auth-card form input:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.10);
+}
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.auth-card form .remember-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #1976d2;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.auth-btn:hover {
+    background: #102a43;
+    transform: translateY(-2px);
+}
+
+#loginMessage,
+#registerMessage {
+    color: #d32f2f;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.auth-bottom {
+    text-align: center;
+    color: #627d98;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.auth-bottom a {
+    color: #1976d2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-bottom a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .auth-card > h2 {
+        font-size: 22px;
+    }
+}

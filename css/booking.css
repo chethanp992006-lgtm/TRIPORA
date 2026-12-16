@@ -1,0 +1,319 @@
+
+/* ===== BOOKING HEADING ===== */
+
+.booking-heading {
+    background: linear-gradient(135deg, #102a43, #1976d2);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.booking-heading h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.booking-heading p {
+    color: #dcecff;
+    font-size: 15px;
+}
+
+
+/* ===== MAIN LAYOUT ===== */
+
+.booking-layout {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+
+/* ===== PASSENGER SECTION ===== */
+
+.passenger-section,
+.fare-section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.passenger-section h2,
+.fare-section h2 {
+    color: #102a43;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* ===== PASSENGER INPUTS ===== */
+
+.passenger-card {
+    border: 1px solid #dce5ee;
+    border-radius: 9px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.passenger-card h3 {
+    color: #1976d2;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.passenger-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.booking-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.booking-input label {
+    color: #34495e;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.booking-input input,
+.booking-input select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6e0ea;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.booking-input input:focus,
+.booking-input select:focus {
+    border-color: #1685d9;
+    box-shadow: 0 0 0 3px rgba(22, 133, 217, 0.1);
+}
+
+
+/* ===== SEAT SELECTION ===== */
+
+.seat-heading {
+    margin-top: 35px;
+}
+
+.seat-legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    font-size: 12px;
+    color: #526477;
+}
+
+.seat-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.seat-legend i {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.available {
+    background: #e7f2fc;
+    border: 1px solid #1685d9;
+}
+
+.selected {
+    background: #1685d9;
+}
+
+.occupied {
+    background: #aab5c0;
+}
+
+.aircraft-label {
+    text-align: center;
+    background: #edf4fb;
+    color: #1976d2;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.seat-map {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    max-width: 350px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #dce5ee;
+    border-radius: 50px 50px 12px 12px;
+}
+
+.seat {
+    height: 36px;
+    border: 1px solid #1685d9;
+    border-radius: 7px 7px 4px 4px;
+    background: #e7f2fc;
+    color: #1976d2;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.seat:hover:not(:disabled) {
+    background: #c8e4fa;
+}
+
+.seat.selected {
+    background: #1685d9;
+    color: white;
+}
+
+.seat.occupied {
+    background: #aab5c0;
+    color: white;
+    border-color: #aab5c0;
+    cursor: not-allowed;
+}
+
+.seat-aisle {
+    visibility: hidden;
+}
+
+.seat-message {
+    text-align: center;
+    color: #1976d2;
+    font-size: 13px;
+    margin: 18px 0;
+}
+
+
+/* ===== CONTINUE BUTTON ===== */
+
+.continue-btn {
+    width: 100%;
+    padding: 15px;
+    background: #1685d9;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.continue-btn:hover {
+    background: #0c65aa;
+}
+
+
+/* ===== FLIGHT SUMMARY ===== */
+
+#bookingFlightDetails {
+    background: #f3f8fd;
+    border-radius: 8px;
+    padding: 18px;
+    margin-top: 20px;
+    color: #34495e;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+#bookingFlightDetails h3 {
+    color: #102a43;
+    margin-bottom: 10px;
+}
+
+
+/* ===== FARE SUMMARY ===== */
+
+.fare-details {
+    border-top: 1px solid #e0e7ef;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+.fare-details h3 {
+    color: #102a43;
+    margin-bottom: 18px;
+}
+
+.fare-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 14px;
+    color: #526477;
+}
+
+.fare-row strong {
+    color: #102a43;
+}
+
+.total-row {
+    border-top: 1px solid #dce5ee;
+    padding-top: 18px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.total-row strong {
+    color: #1685d9;
+    font-size: 20px;
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 850px) {
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .passenger-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .passenger-section,
+    .fare-section {
+        padding: 20px;
+    }
+
+    .booking-heading h1 {
+        font-size: 27px;
+    }
+
+    .seat-map {
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .seat {
+        height: 32px;
+        font-size: 9px;
+    }
+}

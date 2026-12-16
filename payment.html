@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPORA | Payment</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+    <link rel="stylesheet" href="css/payment.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>TRIPORA</h2>
+        <a href="index.html">Home</a>
+        <a href="mybookings.html">My Bookings</a>
+    </nav>
+</header>
+
+<main class="booking-container">
+    <h1>Complete Your Payment</h1>
+    <p>Secure your journey with TRIPORA.</p>
+
+    <section class="booking-section">
+        <h2>Booking Summary</h2>
+        <div id="paymentSummary">
+            Loading booking details...
+        </div>
+    </section>
+
+    <section class="booking-section">
+        <h2>Select Payment Method</h2>
+
+        <form id="paymentForm">
+
+            <label>
+                <input type="radio" name="paymentMethod"
+                       value="UPI" checked>
+                UPI Payment
+            </label>
+
+            <label>
+                <input type="radio" name="paymentMethod"
+                       value="Card">
+                Credit / Debit Card
+            </label>
+
+            <div id="upiFields">
+                <label for="upiId">UPI ID</label>
+                <input type="text" id="upiId"
+                       placeholder="example@upi">
+            </div>
+
+            <div id="cardFields" style="display:none;">
+                <label for="cardName">Card Holder Name</label>
+                <input type="text" id="cardName"
+                       placeholder="Enter card holder name">
+
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber"
+                       placeholder="16 digit card number"
+                       maxlength="16">
+
+                <label for="expiry">Expiry Date</label>
+                <input type="month" id="expiry">
+
+                <label for="cvv">CVV</label>
+                <input type="password" id="cvv"
+                       placeholder="CVV" maxlength="4">
+            </div>
+
+            <p id="paymentMessage"></p>
+
+            <button type="submit" class="primary-btn">
+                Pay Now
+            </button>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 TRIPORA. Your Journey, Our Priority.</p>
+</footer>
+
+<script src="js/payment.js"></script>
+</body>
+</html>

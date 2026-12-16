@@ -1,0 +1,127 @@
+
+/* PAYMENT PAGE */
+
+.booking-container {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+.booking-container > h1 {
+    color: #102a43;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.booking-container > p {
+    color: #627d98;
+    margin-bottom: 30px;
+}
+
+.booking-section {
+    background: #ffffff;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.08);
+}
+
+.booking-section h2 {
+    color: #102a43;
+    margin-bottom: 22px;
+    font-size: 22px;
+}
+
+#paymentSummary p {
+    margin: 12px 0;
+    color: #486581;
+    font-size: 15px;
+}
+
+#paymentSummary hr {
+    border: 0;
+    border-top: 1px solid #d9e2ec;
+    margin: 18px 0;
+}
+
+#paymentSummary h3 {
+    color: #1976d2;
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+#paymentForm label {
+    display: block;
+    color: #243b53;
+    font-weight: 600;
+    margin: 16px 0 8px;
+}
+
+#paymentForm input[type="radio"] {
+    accent-color: #1976d2;
+    margin-right: 8px;
+}
+
+#paymentForm input:not([type="radio"]) {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #bcccdc;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#paymentForm input:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12);
+}
+
+#upiFields,
+#cardFields {
+    background: #f4f8fc;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 18px;
+}
+
+#paymentMessage {
+    color: #d32f2f;
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #1976d2;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #102a43;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .booking-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .booking-section {
+        padding: 20px;
+    }
+
+    .booking-container > h1 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPORA | Booking Confirmation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/confirmation.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>TRIPORA</h2>
+        <a href="index.html">Home</a>
+        <a href="mybookings.html">My Bookings</a>
+    </nav>
+</header>
+
+<main class="confirmation-container">
+
+    <div class="success-message">
+        <div class="success-icon">✓</div>
+        <h1>Booking Confirmed!</h1>
+        <p>Your flight ticket has been successfully booked.</p>
+    </div>
+
+    <section class="ticket" id="ticket">
+
+        <div class="ticket-header">
+            <div>
+                <h2>TRIPORA</h2>
+                <p>Electronic Flight Ticket</p>
+            </div>
+
+            <span class="confirmed-badge">CONFIRMED</span>
+        </div>
+
+        <hr>
+
+        <div id="ticketDetails">
+            Loading ticket details...
+        </div>
+
+        <hr>
+
+        <div class="ticket-footer">
+            <p>Thank you for booking with TRIPORA!</p>
+            <p>Your Journey, Our Priority.</p>
+        </div>
+
+    </section>
+
+    <div class="ticket-actions">
+        <button onclick="window.print()" class="print-btn">
+            Print Ticket
+        </button>
+
+        <a href="mybookings.html" class="bookings-btn">
+            My Bookings
+        </a>
+
+        <a href="index.html" class="home-btn">
+            Back to Home
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 TRIPORA. Your Journey, Our Priority.</p>
+</footer>
+
+<script src="js/confirmation.js"></script>
+
+</body>
+</html>
