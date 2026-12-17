@@ -42,9 +42,10 @@ if (!search) {
         try {
             flightList.innerHTML = "<p>Loading flights...</p>";
 
-            const response = await fetch(
-                "http://localhost:5000/api/flights"
-            );
+           const response = await fetch(
+    "https://tripora-backend-vlyz.onrender.com/api/flights"
+);
+            
 
             if (!response.ok) {
                 throw new Error("Unable to load flights");
