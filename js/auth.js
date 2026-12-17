@@ -1,6 +1,6 @@
 
 // TRIPORA USER AUTHENTICATION
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://tripora-backend-vlyz.onrender.com/api";
 
 // USER REGISTRATION
 const registerForm = document.getElementById("registerForm");
