@@ -103,7 +103,11 @@ if (loginForm) {
                 role: result.user.role
             }));
 
-            window.location.href = "index.html";
+            const nextPage = localStorage.getItem("triporaAfterLogin");
+
+localStorage.removeItem("triporaAfterLogin");
+
+window.location.href = nextPage || "index.html";
 
         } catch (error) {
             console.error("Login Error:", error);
